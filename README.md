@@ -1,30 +1,26 @@
 # Dewesoft AI plugins
 
-Plugins that let AI assistants such as Claude and Codex work with Dewesoft products.
+Plugins for using Dewesoft products from AI assistants such as Claude and Codex.
 
-| Plugin | What it does |
-|---|---|
-| [`dewesoft-e`](plugins/dewesoft-e) | Work with DewesoftE and openDAQ devices: find and connect them, read signals, change settings, and search the documentation. |
+- [DewesoftE](plugins/dewesoft-e): find DewesoftE and openDAQ devices, read their signals and change their settings.
 
-> **Not released yet.** `dewesoft-e` starts a server, `dewesoft-e-mcp`, that isn't on PyPI yet. Until it is, the
-> plugin installs but its tools don't start.
+> **Not released yet.** You can install the DewesoftE plugin, but it won't work until its server is published.
 
 ## Install
 
-`dewesoft-e` needs [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) first. The DewesoftE plugin needs it to run.
 
-**Claude Code**
+In Claude Code:
 
     /plugin marketplace add Dewesoft/ai-plugins
     /plugin install dewesoft-e@dewesoft-ai
 
-**Codex**
+For Codex, run this in a terminal, then enter `/plugins` in Codex and install `dewesoft-e`:
 
     codex plugin marketplace add Dewesoft/ai-plugins
 
-Then enter `/plugins` in Codex and install `dewesoft-e` from there.
+Questions? Write to [support@dewesoft.com](mailto:support@dewesoft.com).
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE). The Dewesoft name and logo are trademarks of Dewesoft and are not
-covered by it.
+[Apache License 2.0](LICENSE). It does not cover the Dewesoft name and logo, which are trademarks of Dewesoft.
