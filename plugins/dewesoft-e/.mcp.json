@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "daq": {
+      "command": "uvx",
+      "args": ["dewesoft-e-mcp@1.0.0"]
+    }
+  }
+}

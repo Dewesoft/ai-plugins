@@ -1,0 +1,18 @@
+{
+  "name": "dewesoft-ai",
+  "description": "Plugins that let AI assistants work with Dewesoft products.",
+  "owner": {
+    "name": "Dewesoft",
+    "email": "support@dewesoft.com",
+    "url": "https://dewesoft.com"
+  },
+  "plugins": [
+    {
+      "name": "dewesoft-e",
+      "source": "./plugins/dewesoft-e",
+      "description": "Work with DewesoftE and openDAQ devices: find and connect them, read signals, change settings, and search the documentation.",
+      "category": "development",
+      "tags": ["dewesoft", "opendaq", "data-acquisition", "mcp"]
+    }
+  ]
+}

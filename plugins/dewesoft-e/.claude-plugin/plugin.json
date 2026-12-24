@@ -1,0 +1,15 @@
+{
+  "name": "dewesoft-e",
+  "displayName": "DewesoftE",
+  "version": "0.1.0",
+  "description": "Work with DewesoftE and openDAQ devices: find and connect them, read signals, change settings, and search the documentation.",
+  "author": {
+    "name": "Dewesoft",
+    "email": "support@dewesoft.com",
+    "url": "https://dewesoft.com"
+  },
+  "homepage": "https://github.com/Dewesoft/ai-plugins",
+  "repository": "https://github.com/Dewesoft/ai-plugins",
+  "keywords": ["dewesoft", "dewesofte", "opendaq", "data acquisition", "measurement", "mcp"],
+  "icon": "./assets/icon.png"
+}

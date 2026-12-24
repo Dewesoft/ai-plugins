@@ -1,0 +1,31 @@
+{
+  "name": "dewesoft-e",
+  "version": "0.1.0",
+  "description": "Work with DewesoftE and openDAQ devices: find and connect them, read signals, change settings, and search the documentation.",
+  "author": {
+    "name": "Dewesoft",
+    "email": "support@dewesoft.com",
+    "url": "https://dewesoft.com"
+  },
+  "homepage": "https://github.com/Dewesoft/ai-plugins",
+  "repository": "https://github.com/Dewesoft/ai-plugins",
+  "keywords": ["dewesoft", "dewesofte", "opendaq", "data acquisition", "measurement", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DewesoftE",
+    "shortDescription": "Work with DewesoftE and openDAQ devices",
+    "longDescription": "Find and connect DewesoftE and openDAQ devices on your network, read their signals, change their settings and manage their files, with the documentation at hand.",
+    "developerName": "Dewesoft",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://dewesoft.com",
+    "defaultPrompt": [
+      "Find the DewesoftE devices on my network and list their signals",
+      "Show me statistics for one second of a signal",
+      "Search the documentation for how to read a signal in Python"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
