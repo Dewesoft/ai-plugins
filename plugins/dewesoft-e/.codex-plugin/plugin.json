@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/Dewesoft/ai-plugins",
   "repository": "https://github.com/Dewesoft/ai-plugins",
+  "license": "Apache-2.0",
   "keywords": ["dewesoft", "dewesofte", "opendaq", "data acquisition", "measurement", "mcp"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

@@ -23,3 +23,8 @@ Plugins that let AI assistants such as Claude and Codex work with Dewesoft produ
     codex plugin marketplace add Dewesoft/ai-plugins
 
 Then enter `/plugins` in Codex and install `dewesoft-e` from there.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). The Dewesoft name and logo are trademarks of Dewesoft and are not
+covered by it.
